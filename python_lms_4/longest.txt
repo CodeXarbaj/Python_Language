@@ -1,0 +1,4 @@
+Python is easy.
+Data science is growing fast.
+Artificial Intelligence and Machine Learning are the future technologies.
+Hello world!
